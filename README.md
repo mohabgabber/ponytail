@@ -229,3 +229,5 @@ You know exactly why.
    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
  </picture>
 </a>
+
+Fork-specific additions are licensed under [GPLv3](LICENSES/GPL-3.0-only.txt). See [copyright and license scope](COPYRIGHT.md).
